@@ -1,5 +1,7 @@
 # AIUB Campus Explorer
 
+Made by **Maher Khan**.
+
 A 3D tour of the AIUB campus in Dhaka. Walk around, fly a drone, or step inside ten rooms such as the library, labs and auditorium.
 
 **Open the tour: https://noth3llfire.github.io/aiub-campus/**
