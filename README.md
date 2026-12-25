@@ -9,6 +9,8 @@ A 3D tour of the AIUB campus in Dhaka. Walk around, fly a drone, or step inside 
 - **Phone:** joystick to walk, drag to look around.
 - **Computer:** W A S D and the mouse, Tab for the drone.
 
-Student-made, not an official AIUB website. Building heights, room sizes and other details are approximate.
+## Disclaimer
+
+This is a student-made 3D model. It is **not an official AIUB model** and is not endorsed or checked by American International University-Bangladesh. It is **not 100% accurate**: buildings, room locations, sizes, distances and gates may be approximate, incomplete or out of date. Do not rely on it or base any work or decision on it. You use it at your own risk. For correct information, contact AIUB or visit [aiub.edu](https://www.aiub.edu).
 
 Layout © OpenStreetMap contributors. Textures and trees: Poly Haven and ambientCG (CC0). Photos and logo belong to AIUB.
