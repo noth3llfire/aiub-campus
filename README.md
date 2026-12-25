@@ -6,6 +6,7 @@ A 3D tour of the AIUB campus in Dhaka. Walk around, fly a drone, or step inside 
 
 ![The 3D campus from above](share.jpg)
 
+- **Day and night:** opens to match the time on your device. The sun / moon button switches it.
 - **Phone:** joystick to walk, drag to look around.
 - **Computer:** W A S D and the mouse, Tab for the drone.
 
