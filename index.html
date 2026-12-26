@@ -2438,5 +2438,12 @@ window.explorer = { setTime, time: () => timeNow, lamps: LAMPS, jump, step: upda
   setTimeout(() => { $('lookHint').classList.add('hide'); }, 9000);
 })();
 </script>
+<script>
+if (location.hostname === 'noth3llfire.github.io') {   // copies opened elsewhere are not counted
+  window.goatcounter = { path: '/aiub-campus/', title: 'AIUB Campus Explorer' };   // one page name, whatever Facebook adds to the link
+  const s = document.createElement('script'); s.async = true; s.dataset.goatcounter = 'https://aiub-campus.goatcounter.com/count';
+  s.crossOrigin = 'anonymous'; s.integrity = 'sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ'; s.src = 'https://gc.zgo.at/count.v5.js'; document.body.append(s);
+}
+</script>
 </body>
 </html>
